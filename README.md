@@ -27,7 +27,7 @@ interativas.
 ## Development Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ruby,ts,react,python,postgres,vscode&perline=7" />
+  <img src="https://skillicons.dev/icons?i=ruby,ts,react,python,postgres&perline=7" />
 </p>
 
 ## GitHub Stats
